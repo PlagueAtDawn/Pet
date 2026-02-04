@@ -1,0 +1,52 @@
+.shadows-into-light-regular {
+  font-family: "Shadows Into Light", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.yellowtail-regular {
+ font-family: "Yellowtail", cursive;
+  font-weight: 300;
+  font-style: normal;
+}* 
+{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+
+h1 {
+  color: rgb(110, 6, 207);
+  font-family: "Shadows Into Light", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+p {
+  color: rgb(181, 7, 105);
+}
+ul {
+  color: rgb(208, 97, 64);
+}
+li {
+  color: rgb(231, 125, 50);
+}
+
+h2{
+.green aqua 
+ color: rgb(110, 6, 207);
+  font-family: "Yellowtail", cursive;
+  font-weight: 300;
+  font-style: normal;
+}
+
+
+.green {
+  color: rgb(110, 6, 207);
+}
